@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Debate Round Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-labelledby="page-title">
+      <section class="hero">
+        <p class="eyebrow">Debate tally</p>
+        <h1 id="page-title">Round Scoreboard</h1>
+        <p class="intro">
+          Keep Team 1 and Team 2 visible while you add or deduct points during a round.
+        </p>
+      </section>
+
+      <section class="scoreboard" aria-label="Team scores">
+        <article class="team-card" data-team="team1">
+          <div class="team-heading">
+            <h2>Team 1</h2>
+            <p>Current score</p>
+          </div>
+          <output class="score" id="team1-score" aria-live="polite">0</output>
+          <div class="controls" aria-label="Team 1 score controls">
+            <button type="button" class="score-button increase" data-team="team1" data-delta="1">
+              <span aria-hidden="true">▲</span>
+              <span>+1</span>
+            </button>
+            <button type="button" class="score-button increase" data-team="team1" data-delta="5">
+              <span aria-hidden="true">▲</span>
+              <span>+5</span>
+            </button>
+            <button type="button" class="score-button decrease" data-team="team1" data-delta="-1">
+              <span aria-hidden="true">▼</span>
+              <span>-1</span>
+            </button>
+            <button type="button" class="score-button decrease" data-team="team1" data-delta="-5">
+              <span aria-hidden="true">▼</span>
+              <span>-5</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="team-card" data-team="team2">
+          <div class="team-heading">
+            <h2>Team 2</h2>
+            <p>Current score</p>
+          </div>
+          <output class="score" id="team2-score" aria-live="polite">0</output>
+          <div class="controls" aria-label="Team 2 score controls">
+            <button type="button" class="score-button increase" data-team="team2" data-delta="1">
+              <span aria-hidden="true">▲</span>
+              <span>+1</span>
+            </button>
+            <button type="button" class="score-button increase" data-team="team2" data-delta="5">
+              <span aria-hidden="true">▲</span>
+              <span>+5</span>
+            </button>
+            <button type="button" class="score-button decrease" data-team="team2" data-delta="-1">
+              <span aria-hidden="true">▼</span>
+              <span>-1</span>
+            </button>
+            <button type="button" class="score-button decrease" data-team="team2" data-delta="-5">
+              <span aria-hidden="true">▼</span>
+              <span>-5</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <section class="round-tools" aria-label="Round tools">
+        <button type="button" id="reset-button" class="reset-button">Reset round</button>
+        <p id="status-message" class="status-message" aria-live="polite">
+          Scores are saved on this computer as you go.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
